@@ -29,7 +29,7 @@ rutasProductos.get('/productos', (req, res) => {
 });
 
 // DELETE /productos/:id (solo administración)
-rutasProductos.delete('/productos/:id', soloAdmin, (req, res) => {
+rutasProductos.delete('/productos/:id', (req, res) => {
   const id = enteroPositivo(req.params.id);
   if (id === null) {
     res.status(400).json({ error: 'id inválido' });

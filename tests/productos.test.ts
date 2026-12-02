@@ -22,7 +22,7 @@ describe('GET /productos', () => {
   });
 
   it('cooperativa inválida: 400', async () => {
-    const res = await request(app).get('/productos?coop=abc');
+    const res = await request(app).get('/productos?coop=123');
     expect(res.status).toBe(400);
   });
 
